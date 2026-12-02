@@ -1,0 +1,13 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import './i18n/index.js';
+import './index.css';
+import App from './App.jsx';
+import Preloader from './components/Preloader.jsx';
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <Preloader />
+    <App />
+  </StrictMode>,
+);

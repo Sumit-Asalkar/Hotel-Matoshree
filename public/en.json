@@ -1,0 +1,9 @@
+{
+  "testimonials": {
+    "title": "Words from Our Partners",
+    "partner1": {
+      "quote": "Working with Hotel Matoshree has been a wonderful experience. Their strong brand and support system have been instrumental in our business growth. The unique taste of their tea and excellent hotel service always keep our customers satisfied.",
+      "attribution": "{{PARTNER_1_NAME}}, Franchise Partner, {{CITY_1}}"
+    }
+  }
+}
